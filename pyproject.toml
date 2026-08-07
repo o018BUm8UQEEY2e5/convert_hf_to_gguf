@@ -23,7 +23,7 @@ packages = [
 
 [tool.poetry.urls]
 homepage = "https://ggml.ai"
-repository = "https://github.com/ggml-org/llama.cpp"
+repository = "https://github.com/o018BUm8UQEEY2e5/convert_hf_to_gguf"
 
 [tool.poetry.dependencies]
 python = ">=3.10,<3.15"
