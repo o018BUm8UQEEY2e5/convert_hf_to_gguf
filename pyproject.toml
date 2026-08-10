@@ -7,6 +7,7 @@ name = "convert-hf-to-gguf"
 version = "0.1.0"
 description = "Convert Hugging Face models to GGUF format"
 authors = ["GGML <ggml@ggml.ai>"]
+maintainers = ["yvfu <26564-yvfu@users.noreply.salsa.debian.org>"]
 license = "MIT"
 readme = "README.md"
 keywords = ["ggml", "gguf", "llama.cpp", "huggingface", "converter"]
