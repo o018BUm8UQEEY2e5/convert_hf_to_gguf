@@ -4,7 +4,7 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.poetry]
 name = "convert-hf-to-gguf"
-version = "0.1.1"
+version = "0.1.2"
 description = "Convert Hugging Face models to GGUF format"
 authors = ["GGML <ggml@ggml.ai>"]
 maintainers = ["yvfu <26564-yvfu@users.noreply.salsa.debian.org>"]
