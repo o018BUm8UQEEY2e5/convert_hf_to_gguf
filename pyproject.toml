@@ -31,7 +31,7 @@ repository = "https://github.com/o018BUm8UQEEY2e5/convert_hf_to_gguf"
 python = ">=3.10,<3.15"
 numpy = ">=1.26.4"
 sentencepiece = ">=0.1.98"
-transformers = ">=4.57.0"
+transformers = "==4.57.6"
 protobuf = ">=4.21.0"
 torch = ">=2.6.0"
 tqdm = ">=4.27"
@@ -40,3 +40,8 @@ requests = ">=2.25"
 
 [tool.poetry.scripts]
 convert-hf-to-gguf = "convert_hf_to_gguf:main"
+
+[tool.pytest.ini_options]
+# This repo is a stripped package: the server test harness (utils.py,
+# conftest.py, fixtures/) is not vendored, so only collect package tests.
+testpaths = ["gguf-py/tests"]
